@@ -1,6 +1,6 @@
 # alls-green
 
-A check for whether the dependency jobs are all green.
+A cool check for whether the dependency jobs are all green.
 
 ## Why?
 
