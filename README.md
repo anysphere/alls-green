@@ -27,8 +27,6 @@ This is why I decided to make this action to simplify the maintenance.
 
 --[@webknjaz]
 
-:wq
-
 
 ## Usage
 
@@ -71,7 +69,7 @@ jobs:
     - package-linters
     - tests
 
-    runs-on: Ubuntu-latest
+    runs-on: ubuntu-latest
 
     steps:
     - name: Decide whether the needed jobs succeeded or failed
@@ -99,10 +97,10 @@ important to pass a JSON-serialized `needs` context to this argument.
 *Important:* For this to work properly, it is a must to have the job
 always run, otherwise GitHub will make it `skipped` when any of the
 dependencies fail. In some contexts, `skipped` is interpreted as
-`success` which may lead to undersired, unobvious and even dangerous (as
+`success` which may lead to undesired, unobvious and even dangerous (as
 in security breach "dangerous") side-effects.
-
-
+ 
+ 
 ## Outputs
 
 
